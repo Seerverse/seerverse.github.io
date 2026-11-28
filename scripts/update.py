@@ -36,6 +36,8 @@ MANUAL_FINDINGS = [
      "placement": 85, "status": "accepted", "source": "manual"},
 ]
 SEVERITIES = ("critical", "high", "medium", "low")
+# Platforms kept by hand above; Sherlock's profile also lists their contests, with placeholder titles.
+HAND_KEPT = {f["platform"] for f in MANUAL_FINDINGS}
 MONTH = re.compile(r"^[A-Z][a-z]{2} '\d\d$")
 
 
@@ -56,7 +58,7 @@ def month_iso(label: str) -> str:
 
 
 def sherlock() -> tuple[dict, list[dict]]:
-    """Sherlock's profile lists Sherlock and Code4rena findings together."""
+    """Sherlock's profile lists Sherlock, Code4rena and Immunefi findings together; Immunefi is skipped (hand-kept)."""
     lines = text_lines(fetch(PROFILES["Sherlock"]))
     stats: dict = {}
     for i, s in enumerate(lines[:-2]):
@@ -78,6 +80,11 @@ def sherlock() -> tuple[dict, list[dict]]:
             place = int(lines[i + 7]) if lines[i + 6] == "#" else None
             j = i + 8
             while j + 1 < len(lines) and lines[j].lower() in SEVERITIES:
+                if platform in HAND_KEPT:  # also drop them from the Sherlock card's totals
+                    if lines[j].lower() in stats:
+                        stats[lines[j].lower()] -= 1
+                    j += 2
+                    continue
                 findings.append({
                     "platform": platform,
                     "competition": contest,

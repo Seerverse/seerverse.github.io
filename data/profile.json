@@ -1,12 +1,12 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-11-28T15:30:03Z",
+  "updated": "2026-11-28T20:57:13Z",
   "profiles": [
     {
       "platform": "Sherlock",
       "url": "https://audits.sherlock.xyz/watson/0xSeerBear",
       "stats": {
-        "high": 11,
+        "high": 3,
         "medium": 2,
         "rank": 1424
       }
@@ -46,86 +46,6 @@
     }
   ],
   "findings": [
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
-    {
-      "platform": "Immunefi",
-      "competition": "Audit Competition | Plether",
-      "date": "2026-11",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": 98,
-      "status": "accepted",
-      "source": "Sherlock"
-    },
     {
       "platform": "Immunefi",
       "competition": "Plether",
