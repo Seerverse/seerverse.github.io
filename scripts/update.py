@@ -34,6 +34,9 @@ MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "Plether", "date": "2026-11", "severity": "high",
      "title": "Junior deposits at near-zero principal inflate share supply until the deposit quote overflows and halts LP settlement",
      "placement": 85, "status": "accepted", "source": "manual"},
+    {"platform": "Immunefi", "competition": "Base Everest", "date": "2026-11", "severity": "medium",
+     "title": "Oversized execution witness hits the proofs node's default RPC response limit, halting proofs and proposals",
+     "placement": None, "status": "accepted", "source": "manual"},
 ]
 SEVERITIES = ("critical", "high", "medium", "low")
 # Platforms kept by hand above; Sherlock's profile also lists their contests, with placeholder titles.
