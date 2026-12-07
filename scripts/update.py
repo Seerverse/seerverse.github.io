@@ -20,7 +20,6 @@ PROFILES = {
     "Sherlock": "https://audits.sherlock.xyz/watson/0xSeerBear",
     "Code4rena": "https://code4rena.com/@0xSeer",
     "Cantina": "https://cantina.xyz/u/0xSeer",
-    "HackenProof": "https://hackenproof.com/hackers/0xseerbear",
 }
 # Listed without a fetch: Immunefi answers scripts with a Cloudflare challenge.
 STATIC_PROFILES = [
@@ -130,40 +129,6 @@ def cantina() -> dict:
     return stats
 
 
-def hackenproof() -> tuple[dict, list[dict]]:
-    page = fetch(PROFILES["HackenProof"])
-    raw = re.search(r'<script[^>]*id="__NUXT_DATA__"[^>]*>(.*?)</script>', page, re.S)
-    if not raw:
-        raise ValueError("no __NUXT_DATA__")
-    d = json.loads(raw.group(1))
-
-    def val(ref):
-        return d[ref] if isinstance(ref, int) and 0 <= ref < len(d) else ref
-
-    me = next(x for x in d if isinstance(x, dict) and val(x.get("nickname")) == "0xseerbear"
-              and "influenced_programs" in x)
-    stats = {"rank": val(me["rank"])}
-    profile = val(me["user_profile"])
-    if isinstance(profile, dict):
-        stats["reputation"] = val(profile.get("reputation"))
-    rows = []
-    for ref in val(me["influenced_programs"]):
-        entry = val(ref)
-        prog = val(entry["program"])
-        rows.append({
-            "platform": "HackenProof",
-            "competition": val(prog["title"]),
-            "date": None,
-            "severity": "undisclosed",
-            "title": "Hall of fame; severity not public",
-            "count": val(entry["reports_amount"]),
-            "placement": val(entry["rank"]),
-            "status": "accepted",
-            "link": "https://hackenproof.com/programs/" + val(prog["slug"]),
-        })
-    return stats, rows
-
-
 def main() -> int:
     old = json.loads(OUT.read_text()) if OUT.exists() else {}
     old_profiles = {p["platform"]: p for p in old.get("profiles", [])}
@@ -188,7 +153,6 @@ def main() -> int:
     run("Sherlock", sherlock)
     run("Code4rena", code4rena)
     run("Cantina", cantina)
-    run("HackenProof", hackenproof)
     profiles.extend(STATIC_PROFILES)
     findings.extend(MANUAL_FINDINGS)
 

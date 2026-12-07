@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-07T19:03:03Z",
+  "updated": "2026-12-07T19:08:16Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -29,14 +29,6 @@
         "medium": 0,
         "low": 1,
         "reputation": 35
-      }
-    },
-    {
-      "platform": "HackenProof",
-      "url": "https://hackenproof.com/hackers/0xseerbear",
-      "stats": {
-        "rank": 2700,
-        "reputation": 147
       }
     },
     {
@@ -125,30 +117,6 @@
       "placement": 20,
       "status": "accepted",
       "source": "Sherlock"
-    },
-    {
-      "platform": "HackenProof",
-      "competition": "Mawari SC DualDefense Audit",
-      "date": null,
-      "severity": "undisclosed",
-      "title": "Hall of fame; severity not public",
-      "count": 1,
-      "placement": 3,
-      "status": "accepted",
-      "link": "https://hackenproof.com/programs/mawari-sc-dualdefense-audit",
-      "source": "HackenProof"
-    },
-    {
-      "platform": "HackenProof",
-      "competition": "Mawari SC DualDefense Audit: Part Two",
-      "date": null,
-      "severity": "undisclosed",
-      "title": "Hall of fame; severity not public",
-      "count": 2,
-      "placement": 10,
-      "status": "accepted",
-      "link": "https://hackenproof.com/programs/mawari-sc-dualdefense-audit-part-two",
-      "source": "HackenProof"
     }
   ]
 }
