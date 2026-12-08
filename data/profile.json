@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-08T03:06:32Z",
+  "updated": "2026-12-08T03:25:49Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -49,6 +49,16 @@
       "source": "manual"
     },
     {
+      "platform": "Sherlock",
+      "competition": "Onlend",
+      "date": "2026-12",
+      "severity": "high",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
       "platform": "Immunefi",
       "competition": "Plether",
       "date": "2026-11",
@@ -74,6 +84,26 @@
       "date": "2026-11",
       "severity": "medium",
       "title": "Oversized execution witness hits the proofs node's default RPC response limit, halting proofs and proposals",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "Sherlock",
+      "competition": "Centrifuge",
+      "date": "2026-11",
+      "severity": "medium",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "Sherlock",
+      "competition": "Centrifuge",
+      "date": "2026-11",
+      "severity": "medium",
+      "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",
       "source": "manual"

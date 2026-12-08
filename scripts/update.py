@@ -39,10 +39,20 @@ MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "INTMAX V3", "date": "2026-12", "severity": "critical",
      "title": "Finding not yet public.",
      "placement": None, "status": "accepted", "source": "manual"},
+    # Sherlock rows below are dropped automatically once Sherlock's profile lists the same contest.
+    {"platform": "Sherlock", "competition": "Onlend", "date": "2026-12", "severity": "high",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "Sherlock", "competition": "Centrifuge", "date": "2026-11", "severity": "medium",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "Sherlock", "competition": "Centrifuge", "date": "2026-11", "severity": "medium",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
 ]
 SEVERITIES = ("critical", "high", "medium", "low")
 # Platforms kept by hand above; Sherlock's profile also lists their contests, with placeholder titles.
-HAND_KEPT = {f["platform"] for f in MANUAL_FINDINGS}
+HAND_KEPT = {"Immunefi"}
 MONTH = re.compile(r"^[A-Z][a-z]{2} '\d\d$")
 
 
@@ -157,7 +167,9 @@ def main() -> int:
     run("Code4rena", code4rena)
     run("Cantina", cantina)
     profiles.extend(STATIC_PROFILES)
-    findings.extend(MANUAL_FINDINGS)
+    scraped = list(findings)
+    findings.extend(m for m in MANUAL_FINDINGS if not any(
+        f["platform"] == m["platform"] and m["competition"].lower() in f["competition"].lower() for f in scraped))
 
     findings.sort(key=lambda f: f["date"] or "", reverse=True)
     data = {
