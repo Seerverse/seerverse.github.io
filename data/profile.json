@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-08T03:27:53Z",
+  "updated": "2026-12-08T03:31:05Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -83,6 +83,16 @@
       "competition": "Base Everest",
       "date": "2026-11",
       "severity": "medium",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "Immunefi",
+      "competition": "Base Everest",
+      "date": "2026-11",
+      "severity": "critical",
       "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",
