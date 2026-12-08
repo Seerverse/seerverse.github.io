@@ -39,6 +39,12 @@ MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "INTMAX V3", "date": "2026-12", "severity": "critical",
      "title": "Finding not yet public.",
      "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "Cantina", "competition": "Revert v4lend", "date": "2026-10", "severity": "high",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "Cantina", "competition": "Revert v4lend", "date": "2026-10", "severity": "high",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
     # Sherlock rows below are dropped automatically once Sherlock's profile lists the same contest.
     {"platform": "Sherlock", "competition": "Onlend", "date": "2026-12", "severity": "high",
      "title": "Finding not yet public.",

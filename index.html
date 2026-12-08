@@ -158,9 +158,9 @@ fetch("data/profile.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
  document.getElementById("profiles").innerHTML=d.profiles.map(p=>{
   const n=F.filter(f=>f.platform===p.platform);
   const by=SEV.filter(s=>n.some(f=>f.severity===s)).map(s=>'<span class="w-'+s+'">'+n.filter(f=>f.severity===s).length+" "+s+'</span>').join(" · ");
-  const st=SEV.filter(s=>p.stats[s]).map(s=>p.stats[s]+" "+s).join(" · ");
+  const st=SEV.filter(s=>p.stats[s]&&!n.some(f=>f.severity===s)).map(s=>p.stats[s]+" "+s).join(" · ");
   const extra=[p.stats.rank?"rank #"+p.stats.rank:"",p.stats.reputation!=null?"rep "+p.stats.reputation:""].filter(Boolean).join(" · ");
-  return '<a class="prof stone" href="'+esc(p.url)+'" target="_blank" rel="noopener"><div class="n">'+esc(p.platform)+' ↗</div><div class="h">@'+esc(HANDLES[p.platform]||"")+'</div><div class="s">'+(by||(st?st+" (list not public)":"no public findings yet"))+'</div><div class="h">'+extra+'</div></a>';
+  return '<a class="prof stone" href="'+esc(p.url)+'" target="_blank" rel="noopener"><div class="n">'+esc(p.platform)+' ↗</div><div class="h">@'+esc(HANDLES[p.platform]||"")+'</div><div class="s">'+([by,st&&st+" (list not public)"].filter(Boolean).join(" · ")||"no public findings yet")+'</div><div class="h">'+extra+'</div></a>';
  }).join("");
  const plats=["All",...new Set(F.map(f=>f.platform))];
  let cur="All";
