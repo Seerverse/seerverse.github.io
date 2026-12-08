@@ -36,6 +36,9 @@ MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "Base Everest", "date": "2026-11", "severity": "medium",
      "title": "Oversized execution witness hits the proofs node's default RPC response limit, halting proofs and proposals",
      "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "Immunefi", "competition": "INTMAX V3", "date": "2026-12", "severity": "critical",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
 ]
 SEVERITIES = ("critical", "high", "medium", "low")
 # Platforms kept by hand above; Sherlock's profile also lists their contests, with placeholder titles.
