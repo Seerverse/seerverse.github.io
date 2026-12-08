@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-08T03:25:49Z",
+  "updated": "2026-12-08T03:26:56Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -83,7 +83,7 @@
       "competition": "Base Everest",
       "date": "2026-11",
       "severity": "medium",
-      "title": "Oversized execution witness hits the proofs node's default RPC response limit, halting proofs and proposals",
+      "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",
       "source": "manual"
