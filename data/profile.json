@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-09T20:55:32Z",
+  "updated": "2026-12-09T21:40:32Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -38,6 +38,16 @@
     }
   ],
   "findings": [
+    {
+      "platform": "Immunefi",
+      "competition": "INTMAX V3",
+      "date": "2026-12",
+      "severity": "critical",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
     {
       "platform": "Immunefi",
       "competition": "INTMAX V3",
