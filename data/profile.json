@@ -59,16 +59,6 @@
       "source": "manual"
     },
     {
-      "platform": "Immunefi",
-      "competition": "INTMAX V3",
-      "date": "2026-12",
-      "severity": "critical",
-      "title": "Finding not yet public.",
-      "placement": null,
-      "status": "accepted",
-      "source": "manual"
-    },
-    {
       "platform": "Sherlock",
       "competition": "Onlend",
       "date": "2026-12",
@@ -102,7 +92,7 @@
       "platform": "Immunefi",
       "competition": "Base Everest",
       "date": "2026-11",
-      "severity": "medium",
+      "severity": "high",
       "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",
@@ -112,7 +102,7 @@
       "platform": "Immunefi",
       "competition": "Base Everest",
       "date": "2026-11",
-      "severity": "critical",
+      "severity": "high",
       "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",
