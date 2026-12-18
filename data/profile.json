@@ -92,7 +92,7 @@
       "platform": "Immunefi",
       "competition": "Base Everest",
       "date": "2026-11",
-      "severity": "high",
+      "severity": "critical",
       "title": "Finding not yet public.",
       "placement": null,
       "status": "accepted",

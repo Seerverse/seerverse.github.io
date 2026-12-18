@@ -33,7 +33,7 @@ MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "Plether", "date": "2026-11", "severity": "high",
      "title": "Junior deposits at near-zero principal inflate share supply until the deposit quote overflows and halts LP settlement",
      "placement": 85, "status": "accepted", "source": "manual"},
-    {"platform": "Immunefi", "competition": "Base Everest", "date": "2026-11", "severity": "high",
+    {"platform": "Immunefi", "competition": "Base Everest", "date": "2026-11", "severity": "critical",
      "title": "Finding not yet public.",
      "placement": None, "status": "accepted", "source": "manual"},
     {"platform": "Immunefi", "competition": "Base Everest", "date": "2026-11", "severity": "high",
