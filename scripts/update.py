@@ -21,11 +21,12 @@ PROFILES = {
     "Code4rena": "https://code4rena.com/@0xSeer",
     "Cantina": "https://cantina.xyz/u/0xSeer",
 }
-# Listed without a fetch: Immunefi answers scripts with a Cloudflare challenge.
+# Listed without a fetch: Immunefi answers scripts with a Cloudflare challenge, HackenProof with a 403.
 STATIC_PROFILES = [
     {"platform": "Immunefi", "url": "https://immunefi.com/profile/SeerBear/", "stats": {}},
+    {"platform": "HackenProof", "url": "https://hackenproof.com/hackers/0xseerbear", "stats": {}},
 ]
-# Hand-kept, since Immunefi cannot be fetched. Titles are the official ones from the competition report.
+# Hand-kept, since Immunefi and HackenProof cannot be fetched. Titles are the official ones from the competition report.
 MANUAL_FINDINGS = [
     {"platform": "Immunefi", "competition": "Plether", "date": "2026-11", "severity": "high",
      "title": "Permissionless retryPositionProtectionClose consumes the Latched state before the owner can amend unexecutable close limits",
@@ -43,6 +44,15 @@ MANUAL_FINDINGS = [
      "title": "Finding not yet public.",
      "placement": None, "status": "accepted", "source": "manual"},
     {"platform": "Immunefi", "competition": "INTMAX V3", "date": "2026-12", "severity": "critical",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "HackenProof", "competition": "Beldex Audit Contest", "date": "2026-12", "severity": "critical",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "HackenProof", "competition": "Beldex Audit Contest", "date": "2026-12", "severity": "high",
+     "title": "Finding not yet public.",
+     "placement": None, "status": "accepted", "source": "manual"},
+    {"platform": "HackenProof", "competition": "Beldex Audit Contest", "date": "2026-12", "severity": "high",
      "title": "Finding not yet public.",
      "placement": None, "status": "accepted", "source": "manual"},
     {"platform": "Cantina", "competition": "Revert v4lend", "date": "2026-10", "severity": "high",

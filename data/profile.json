@@ -35,6 +35,11 @@
       "platform": "Immunefi",
       "url": "https://immunefi.com/profile/SeerBear/",
       "stats": {}
+    },
+    {
+      "platform": "HackenProof",
+      "url": "https://hackenproof.com/hackers/0xseerbear",
+      "stats": {}
     }
   ],
   "findings": [
@@ -61,6 +66,36 @@
     {
       "platform": "Sherlock",
       "competition": "Onlend",
+      "date": "2026-12",
+      "severity": "high",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "HackenProof",
+      "competition": "Beldex Audit Contest",
+      "date": "2026-12",
+      "severity": "critical",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "HackenProof",
+      "competition": "Beldex Audit Contest",
+      "date": "2026-12",
+      "severity": "high",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "HackenProof",
+      "competition": "Beldex Audit Contest",
       "date": "2026-12",
       "severity": "high",
       "title": "Finding not yet public.",
