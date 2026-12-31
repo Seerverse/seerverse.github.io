@@ -1,6 +1,6 @@
 {
   "handle": "0xSeerBear",
-  "updated": "2026-12-30T14:17:09Z",
+  "updated": "2026-12-31T14:29:41Z",
   "profiles": [
     {
       "platform": "Sherlock",
@@ -64,16 +64,6 @@
       "source": "manual"
     },
     {
-      "platform": "Sherlock",
-      "competition": "Onlend",
-      "date": "2026-12",
-      "severity": "high",
-      "title": "Finding not yet public.",
-      "placement": null,
-      "status": "accepted",
-      "source": "manual"
-    },
-    {
       "platform": "HackenProof",
       "competition": "Beldex Audit Contest",
       "date": "2026-12",
@@ -96,6 +86,16 @@
     {
       "platform": "HackenProof",
       "competition": "Beldex Audit Contest",
+      "date": "2026-12",
+      "severity": "high",
+      "title": "Finding not yet public.",
+      "placement": null,
+      "status": "accepted",
+      "source": "manual"
+    },
+    {
+      "platform": "Sherlock",
+      "competition": "Onlend",
       "date": "2026-12",
       "severity": "high",
       "title": "Finding not yet public.",
